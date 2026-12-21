@@ -17,7 +17,7 @@ class MainActivity : Activity() {
             gravity = Gravity.CENTER
             setPadding(48, 48, 48, 48)
         }
-        val text = TextView(this).apply {
+        val info = TextView(this).apply {
             text = "Дай приложению доступ к уведомлениям, потом добавь виджет Media Widget на рабочий стол."
             textSize = 18f
         }
@@ -27,7 +27,7 @@ class MainActivity : Activity() {
                 startActivity(Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS))
             }
         }
-        layout.addView(text)
+        layout.addView(info)
         layout.addView(button)
         setContentView(layout)
     }
